@@ -1,0 +1,28 @@
+{
+  "cards": [
+    {
+      "id": "c_001",
+      "name": "草稿速写",
+      "type": "Attack",
+      "cost": 1,
+      "value": 4,
+      "description": "造成 4 点伤害。"
+    },
+    {
+      "id": "c_002",
+      "name": "基础排版",
+      "type": "Defense",
+      "cost": 1,
+      "value": 5,
+      "description": "获得 5 点护盾。"
+    },
+    {
+      "id": "c_003",
+      "name": "浓缩美式",
+      "type": "Skill",
+      "cost": 0,
+      "value": 0,
+      "description": "失去 5% 血量。立刻获得 2 点精力，抽 1 张牌。"
+    }
+  ]
+}
